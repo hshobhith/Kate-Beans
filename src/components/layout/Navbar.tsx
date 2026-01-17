@@ -11,7 +11,7 @@ export default function Header() {
   const [dropdown, setDropdown] = useState<string | null>(null)
 
   return (
-    <header className="w-full border-b border-gray-200 bg-white">
+    <header className="w-full border-b border-gray-200">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
 
         {/* Logo */}
